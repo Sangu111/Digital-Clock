@@ -1,0 +1,93 @@
+
+/* style.css - Digital Clock */
+
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #282c34; /* Dark background */
+    color: #61dafb;            /* Light blue text */
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* Center the clock and its elements */
+.clock-container {
+    text-align: center;
+}
+
+/* Date display styling */
+.date {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #b3e5fc;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+/* Clock display styling */
+.clock {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+/* Animated clock effect using keyframes */
+.animated-clock {
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #61dafb, 0 0 20px #61dafb;
+    }
+    to {
+        text-shadow: 0 0 20px #00bcd4, 0 0 40px #00bcd4;
+    }
+}
+
+/* Toggle button styling */
+.mode-toggle {
+    margin-top: 1rem;
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 20px;
+    background: #444;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.mode-toggle:hover {
+    background: #222;
+}
+
+/* Light mode styles */
+body.light-mode {
+    background-color: #f5f5f5;
+    color: #222;
+}
+.light-mode .clock {
+    color: #1976d2;
+}
+.light-mode .date {
+    color: #1976d2;
+}
+.light-mode .mode-toggle {
+    background: #e0e0e0;
+    color: #222;
+}
+.light-mode .mode-toggle:hover {
+    background: #bdbdbd;
+}
